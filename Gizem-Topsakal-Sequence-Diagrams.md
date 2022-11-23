@@ -1,5 +1,5 @@
 ### User Story 1 - Players Page
-Displays all the players fetched from database with little information under them.
+Displays all the players fetched from the database with little information under them.
 
 ![PlayersPageSequence](https://user-images.githubusercontent.com/75335500/203518015-1ea41e58-2b97-4877-8de3-08df5adf57e6.png)
 ### User Story 1 - Player Profile Page
